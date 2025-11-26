@@ -16,4 +16,9 @@ I'm **Ice Niño R. Alfanta**
 
 * [SQL and Relational Databases 101]
 -https://courses.cognitiveclass.ai/certificates/6f89752cec1243bf8dc3ea4963411ee4
+### 🔗 Let's Connect!
+
+
+* **Email:** alfanta**alfantaice11@gmail.com
+
 
