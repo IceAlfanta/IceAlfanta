@@ -16,7 +16,7 @@ I'm **Ice Niño R. Alfanta**
 
 * [SQL and Relational Databases 101](https://courses.cognitiveclass.ai/certificates/6f89752cec1243bf8dc3ea4963411ee4
 )
-[OCI Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=2FA3E5D7963EAB0A703F4F034C931D98159BE227979AA393F298C1AD4F6A95EC)
+*[OCI Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=2FA3E5D7963EAB0A703F4F034C931D98159BE227979AA393F298C1AD4F6A95EC)
 
 ### 🔗 Let's Connect!
 
